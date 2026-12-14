@@ -1,0 +1,11 @@
+.next
+out
+build
+node_modules
+coverage
+package-lock.json
+next-env.d.ts
+NewProject
+public
+.husky
+.agents

@@ -46,7 +46,7 @@ Siga esta ordem de dependências ao evoluir o sistema (consultando o `README.md`
 
 ## 4. Regras de Engenharia, Segurança e Privacidade
 
-- **LGPD (*Privacy by Design*):** nunca armazene nome completo, CPF ou número de matrícula de alunos no banco de dados. Armazene apenas `iniciais`, `tag_uid` e `chave_acesso`.
+- **LGPD (_Privacy by Design_):** nunca armazene nome completo, CPF ou número de matrícula de alunos no banco de dados. Armazene apenas `iniciais`, `tag_uid` e `chave_acesso`.
 - **Acesso exclusivo pelo servidor:** o FrontEnd nunca deve se conectar diretamente ao Turso nem expor `TURSO_AUTH_TOKEN`, `ESP32_API_KEY` ou `JWT_SECRET` em código client-side (`NEXT_PUBLIC_*` jamais deve carregar segredos).
 - **Segredos fora do Git:** nunca commite arquivos `.env.local` ou chaves reais. Documente apenas os nomes das variáveis em `.env.example`.
 - **Autenticação e autorização administrativa:**
@@ -67,7 +67,7 @@ Siga esta ordem de dependências ao evoluir o sistema (consultando o `README.md`
 Toda interface construída deve respeitar o padrão estético definido em `NewProject/tag tecnologia de acesso e gestão.pdf`:
 
 - **Fundo:** preto com `círculos.png` aplicado como elemento decorativo de fundo à direita, sem prejudicar a legibilidade em telas pequenas.
-- **Cabeçalho institucional:** logo **TAG** (`TAG.jpeg`) + *"Tecnologia de Acesso e Gestão"* à esquerda; logos do **NITE²** (`MOCKUP NITE².png`) e da **ETE Deputado Afonso Ferraz** (`ETE.png`) à direita.
+- **Cabeçalho institucional:** logo **TAG** (`TAG.jpeg`) + _"Tecnologia de Acesso e Gestão"_ à esquerda; logos do **NITE²** (`MOCKUP NITE².png`) e da **ETE Deputado Afonso Ferraz** (`ETE.png`) à direita.
 - **Semântica de cores:**
   - **Verde** para fluxos e componentes de **Acesso Administrador**.
   - **Vermelho** para fluxos e componentes de **Acesso Individual** (responsáveis).
